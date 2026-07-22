@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://ulicar-lubricentro.vercel.app/sitemap.xml

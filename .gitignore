@@ -1,0 +1,12 @@
+# OS / editor
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Source assets (originals kept out of deploy — optimized versions live in assets/)
+Logo UliCAR.svg
+Screenshot_*.png
+
+# Node / Vercel
+node_modules/
+.vercel
